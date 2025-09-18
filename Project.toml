@@ -1,0 +1,22 @@
+name = "GridapDemo"
+uuid = "72b47bcc-7505-4097-8328-3029090f054d"
+license = "MIT"
+authors = ["tangxiangong <tangxiangong@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+Gridap = "56d4f2e9-7ea1-5844-9cf6-b9c51ca7ce8e"
+GridapGmsh = "3025c34a-b394-11e9-2a55-3fee550c04c8"
+JuliaFormatter = "98e50ef6-434e-11e9-1051-2b60c6c9e899"
+OhMyREPL = "5fb14364-9ced-5910-84b2-373655c76a03"
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
+
+[compat]
+Gridap = "0.19.4"
+GridapGmsh = "0.7.3"
+JuliaFormatter = "2.1.6"
+OhMyREPL = "0.5.29"
+Pluto = "0.20.18"
+Revise = "3.9.0"
+julia = "1.11"
